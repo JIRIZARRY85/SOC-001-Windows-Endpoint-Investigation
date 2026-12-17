@@ -1,0 +1,9 @@
+index=soc_lab "EncodedCommand"
+| rex field=_raw "<EventRecordID>(?<EventRecordID>\d+)</EventRecordID>"
+| rex field=_raw "<Data Name='Image'>(?<Image>[^<]+)</Data>"
+| rex field=_raw "<Data Name='CommandLine'>(?<CommandLine>[^<]+)</Data>"
+| rex field=_raw "<Data Name='ParentImage'>(?<ParentImage>[^<]+)</Data>"
+| rex field=_raw "<Data Name='User'>(?<User>[^<]+)</Data>"
+| dedup host source EventRecordID
+| table _time EventRecordID Image CommandLine ParentImage User
+| sort -_time
