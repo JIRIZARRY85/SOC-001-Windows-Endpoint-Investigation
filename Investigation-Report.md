@@ -17,9 +17,9 @@ The `soc_lab` index was searched for `EncodedCommand`. Regular expressions extra
 
 [Initial detection query](queries/encoded-powershell.spl) (reconstructed from the one-hour search; use a historical time range when reviewing archived data).
 
-![One-hour search](screenshots/SOC-001-Encoded-PowerShell-Detection.webp)
+![One-hour search](screenshots/SOC-001-Encoded-PowerShell-Detection.png)
 
-![Two-hour search](screenshots/SOC-001-Detection.webp)
+![Two-hour search](screenshots/SOC-001-Detection.png)
 
 ### 2. Payload analysis
 
@@ -33,7 +33,7 @@ The command prints a test marker. Encoding alone is not proof of malicious behav
 
 [Reconstructed benign test script](scripts/payload-analysis.ps1)
 
-![Payload analysis](screenshots/SOC-001-Payload-Analysis.webp)
+![Payload analysis](screenshots/SOC-001-Payload-Analysis.png)
 
 ### 3. Deduplication
 
@@ -41,7 +41,7 @@ The final all-time search extracted EventRecordID and applied `dedup host source
 
 [Final detection query](queries/deduplicated-detection.spl)
 
-![Final deduplicated search](screenshots/SOC-001-PowerShell-Detection.webp)
+![Final deduplicated search](screenshots/SOC-001-PowerShell-Detection.png)
 
 ## Disposition and lessons
 
